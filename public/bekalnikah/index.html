@@ -209,10 +209,12 @@ section{padding:clamp(80px,10vw,128px) 0}
 .legend b{font-weight:560;color:var(--ink)}
 .example{margin-top:26px;font-size:15.5px;color:var(--ink-2);background:var(--clay-tint);border-radius:var(--r-md);padding:16px 18px}
 .example b{color:#7D4E36;font-weight:560}
+.example p + p{margin-top:10px}
+.chips{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 .quad{background:var(--card);border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(18px,2.4vw,28px);display:grid;grid-template-columns:28px 1fr 1fr;grid-template-rows:auto 1fr 1fr;gap:10px}
 .quad .ax{font-size:13px;color:var(--ink-3);display:flex;align-items:center;justify-content:center;text-align:center;padding:4px 0}
 .quad .ax.v{writing-mode:vertical-rl;transform:rotate(180deg)}
-.cell{border-radius:var(--r-md);padding:16px;min-height:156px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.cell{border-radius:var(--r-md);padding:16px;min-height:156px;display:flex;flex-direction:column;justify-content:flex-start;gap:14px}
 .cell h4{font-size:15px;font-weight:560;letter-spacing:-0.01em}
 .c1{background:var(--sage-deep);color:#fff}
 .c2{background:var(--sage-tint);color:var(--sage-deep)}
@@ -512,20 +514,20 @@ footer a:hover{color:#fff}
     <div class="quad-wrap">
       <div>
         <h3 class="quad-title rv">Kuadran prioritas membantumu memilih</h3>
-        <p class="lead rv" style="margin-top:16px;font-size:17px">Aplikasi memberi saran, kamu yang memutuskan. Dua kebiasaan di kuadran atas yang dilatih lebih dulu.</p>
+        <p class="lead rv" style="margin-top:16px;font-size:17px">Aplikasi memberi saran, kamu yang memutuskan. Maksimal dua kebiasaan di kotak "Latih sekarang" yang dilatih lebih dulu.</p>
         <div class="legend rv">
-          <div><b>Penting</b><span>Berpengaruh besar pada rumah tangga jangka panjang.</span></div>
-          <div><b>Mendesak</b><span>Sering muncul dan cepat berdampak pada hubungan.</span></div>
+          <div><b>Penting</b><span>Berpengaruh besar pada dirimu dan rumah tangga jangka panjang.</span></div>
+          <div><b>Mendesak</b><span>Sering terlewat atau cepat berdampak, jadi perlu segera dimulai.</span></div>
         </div>
-        <p class="example rv"><b>Contoh:</b> diam berhari-hari saat kecewa masuk kuadran penting dan mendesak, jadi dilatih lebih dulu.</p>
+        <div class="example rv"><p><b>Contoh dari seorang peserta.</b> Ia menulis empat kebiasaan yang ingin ditambah: shalat dhuha 4 rakaat, membaca buku tentang pernikahan 10 halaman sehari, muhasabah 5 menit sebelum tidur, dan shalat subuh di masjid.</p><p>Keempatnya penting, jadi semuanya ada di baris atas. Ia memilih dua untuk 12 pekan ini. Dua lainnya tidak ditinggalkan, hanya belum jadi fokus latihan.</p></div>
       </div>
-      <div class="quad rv" role="img" aria-label="Kuadran prioritas: penting dan mendesak dilatih sekarang, penting tidak mendesak dilatih berikutnya, tidak penting tetapi mendesak cukup disadari, tidak penting dan tidak mendesak dilepaskan dulu">
+      <div class="quad rv" role="img" aria-label="Contoh kuadran prioritas. Latih sekarang: shalat subuh di masjid dan muhasabah 5 menit sebelum tidur. Latih berikutnya: shalat dhuha 4 rakaat dan membaca buku pernikahan 10 halaman sehari. Cukup disadari: membalas chat terlalu cepat. Lepaskan dulu: merapikan feed media sosial.">
         <span></span>
         <span class="ax">Mendesak</span>
         <span class="ax">Tidak mendesak</span>
         <span class="ax v">Penting</span>
-        <div class="cell c1"><h4>Latih sekarang</h4><span class="chip">Diam berhari-hari saat kecewa</span></div>
-        <div class="cell c2"><h4>Latih berikutnya</h4><span class="chip">Menebak niat orang lain</span></div>
+        <div class="cell c1"><h4>Latih sekarang</h4><div class="chips"><span class="chip">Shalat subuh di masjid</span><span class="chip">Muhasabah 5 menit sebelum tidur</span></div></div>
+        <div class="cell c2"><h4>Latih berikutnya</h4><div class="chips"><span class="chip">Shalat dhuha 4 rakaat</span><span class="chip">Baca buku pernikahan 10 halaman sehari</span></div></div>
         <span class="ax v">Tidak penting</span>
         <div class="cell c3"><h4>Cukup disadari</h4><span class="chip">Membalas chat terlalu cepat</span></div>
         <div class="cell c4"><h4>Lepaskan dulu</h4><span class="chip">Merapikan feed media sosial</span></div>
