@@ -81,7 +81,7 @@ h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-0.025em;line-height:1.1}
 
 section{padding:clamp(80px,10vw,128px) 0}
 .head{margin-bottom:clamp(40px,5vw,64px)}
-.head .lead{margin-top:20px}
+.head .lead{margin-top:24px}
 .center{text-align:center}
 .center .h2,.center .lead{margin-left:auto;margin-right:auto}
 .tint{background:var(--paper-2)}
@@ -292,19 +292,30 @@ section{padding:clamp(80px,10vw,128px) 0}
 .pillars p{margin-top:6px;color:var(--ink-2);font-size:15.5px}
 
 /* Pay */
-.pay-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-@media (max-width:900px){.pay-grid{grid-template-columns:1fr 1fr}}
-.pay{border:1px solid var(--line);border-radius:var(--r-lg);padding:28px 24px 24px;background:var(--card);display:flex;flex-direction:column;justify-content:flex-start;min-height:168px}
-.pay b{display:block;font-size:clamp(24px,2.3vw,32px);font-weight:480;letter-spacing:-0.035em;line-height:1.1}
+.h2 .accent{color:var(--clay);font-weight:620}
+.give-get{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:stretch}
+@media (max-width:960px){.give-get{grid-template-columns:1fr}}
+.give,.get{border-radius:var(--r-xl);padding:clamp(24px,3vw,36px)}
+.give{background:var(--card);border:1px solid var(--line)}
+.get{background:var(--sage-deep);color:#fff;display:flex;flex-direction:column}
+.gg-label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#87533A}
+.get .gg-label{color:#E6D3C0}
+.gg-title{margin-top:8px;font-size:clamp(22px,2vw,26px);font-weight:520;letter-spacing:-0.025em;line-height:1.2}
+.pay-grid{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pay{border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 20px;background:var(--paper);display:flex;flex-direction:column}
+.pay b{display:block;font-size:clamp(24px,2.3vw,30px);font-weight:520;letter-spacing:-0.035em;line-height:1.1}
 .pay span{display:block;margin-top:8px;color:var(--ink-2);font-size:14.5px;line-height:1.45}
 .pay.own{background:var(--clay-tint);border-color:#E7D3C3}
-@media (max-width:480px){.pay{padding:20px 18px;min-height:140px}}
-.pay-foot{margin-top:36px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:start}
-@media (max-width:860px){.pay-foot{grid-template-columns:1fr}}
-.checks{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px}
-.checks li{display:flex;align-items:center;gap:10px;font-size:15px}
-.checks svg{width:16px;height:16px;color:var(--sage);flex:none}
-.pay-note{font-size:14px;color:var(--ink-3);max-width:36ch}
+@media (max-width:480px){.pay{padding:18px 16px}.pay b{font-size:22px}}
+.pay-note{margin-top:20px;font-size:14px;color:var(--ink-3)}
+.get-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.get-list li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45;color:rgba(255,255,255,.88)}
+.get-list b{color:#fff;font-weight:600}
+.get-list svg{width:18px;height:18px;flex:none;margin-top:2px;color:#E6D3C0}
+.get .btn{margin-top:auto;align-self:flex-start}
+.get-list{margin-bottom:32px}
+.btn-light{background:var(--paper);color:var(--ink)}
+.btn-light:hover{background:#fff}
 
 /* Register */
 .reg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);position:relative}
@@ -392,10 +403,50 @@ footer a:hover{color:#fff}
 .disclaimer{margin-top:56px;padding-top:26px;border-top:1px solid var(--night-line);font-size:13.5px;color:rgba(233,236,230,.74);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .disclaimer p{max-width:72ch}
 
+/* App */
+.app-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
+@media (max-width:960px){.app-wrap{grid-template-columns:1fr}}
+.feat{margin:36px 0 0}
+.feat div{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.feat dt{font-weight:560;color:var(--ink)}
+.feat dd{margin:0;color:var(--ink-2);font-size:15.5px}
+@media (max-width:560px){.feat div{grid-template-columns:1fr;gap:4px}}
+.stage{margin:0;background:var(--sage-tint);border-radius:var(--r-xl);padding:clamp(32px,4vw,56px) 20px 0;display:flex;flex-direction:column;align-items:center;overflow:hidden;position:relative}
+.stage figcaption{order:-1;align-self:flex-end;margin:-12px 0 16px;font-size:12.5px;color:var(--sage-deep)}
+@media (max-width:560px){.stage figcaption{margin-top:-14px}}
+.phone{width:min(310px,100%);background:#141B18;border-radius:46px 46px 0 0;padding:12px 12px 0;box-shadow:0 30px 60px -30px rgba(29,40,36,.5)}
+.screen{background:var(--paper);border-radius:36px 36px 0 0;padding:26px 16px 22px;display:flex;flex-direction:column;gap:10px}
+.scr-top span{display:block;font-size:12.5px;color:var(--ink-3)}
+.scr-top b{display:block;margin-top:2px;font-size:20px;font-weight:560;letter-spacing:-0.02em;color:var(--ink)}
+.scr-card{background:var(--card);border-radius:18px;padding:14px 14px 13px;border:1px solid var(--line)}
+.scr-card small{display:block;font-size:12px;color:var(--ink-3)}
+.scr-card b{display:block;margin-top:2px;font-size:15.5px;font-weight:560;color:var(--ink)}
+.scr-card p{margin-top:4px;font-size:13px;line-height:1.4;color:var(--ink-2)}
+.scr-card.dark{background:var(--sage-deep);border-color:var(--sage-deep)}
+.scr-card.dark small,.scr-card.dark p{color:rgba(255,255,255,.86)}
+.scr-card.dark b{color:#fff}
+.week{display:flex;gap:5px;margin-top:10px}
+.week i{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.22)}
+.week i.on{background:#E6D3C0}
+.week.light i{background:var(--paper-2)}
+.week.light i.on{background:var(--sage)}
+.scr-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.scr-btns span{text-align:center;font-size:13px;font-weight:560;padding:8px 0;border-radius:999px;border:1px solid rgba(255,255,255,.35);color:#fff}
+.scr-btns .yes{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.scr-buddy{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink-2);padding:4px 2px 0}
+.scr-buddy .av{width:26px;height:26px;border-radius:50%;background:var(--clay-tint);color:#7D4E36;display:grid;place-items:center;font-size:12px;font-weight:600}
+
+/* Hero aims */
+.aim{margin:26px auto 0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.aim-label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#87533A}
+.aim ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:640px}
+.aim li{font-size:15px;font-weight:520;color:var(--sage-deep);background:var(--sage-tint);border-radius:999px;padding:8px 14px}
+@media (max-width:480px){.aim li{font-size:14px;padding:7px 12px}}
+
 /* Reveal */
 .rv{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .rv.in{opacity:1;transform:none}
-.h2.rv{transform:translateY(28px);transition-duration:1s}
+.h2.rv{transition-duration:1s}
 
 /* Section transitions: colored panels unfold to full width as they enter */
 .unfold{--p:1;clip-path:inset(0 calc((1 - var(--p)) * 3.2vw) round calc((1 - var(--p)) * 40px) calc((1 - var(--p)) * 40px) 0 0);will-change:clip-path}
@@ -418,6 +469,7 @@ footer a:hover{color:#fff}
     </a>
     <ul class="nav-links">
       <li><a href="#manfaat">Manfaat</a></li>
+      <li><a href="#aplikasi">Aplikasi</a></li>
       <li><a href="#cara-kerja">Cara kerja</a></li>
       <li><a href="#bayar">Bayar seikhlasnya</a></li>
       <li><a href="#faq">FAQ</a></li>
@@ -430,6 +482,7 @@ footer a:hover{color:#fff}
   </div>
   <nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
     <a href="#manfaat">Manfaat</a>
+    <a href="#aplikasi">Aplikasi</a>
     <a href="#cara-kerja">Cara kerja</a>
     <a href="#bayar">Bayar seikhlasnya</a>
     <a href="#faq">FAQ</a>
@@ -446,7 +499,16 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <p class="kicker rv">Ikhtiar menyiapkan diri, untuk muslim yang sedang menuju pernikahan</p>
     <h1 class="display rv">Masuk pernikahan <em>dengan diri yang lebih siap.</em></h1>
-    <p class="lead rv">Selama 12 pekan, kamu berikhtiar melatih paling banyak dua kebiasaan yang paling berpengaruh untukmu. Misalnya tetap tenang saat kesal, atau bicara tegas tanpa menyakiti.</p>
+    <p class="lead rv">Program 12 pekan di aplikasi Bekal Nikah. Kamu berikhtiar melatih paling banyak dua kebiasaan yang paling berpengaruh untukmu, dengan pendekatan modifikasi perilaku dan konten edukasi yang menemani setiap pekan.</p>
+    <div class="aim rv">
+      <span class="aim-label">Yang kita tuju, insyaAllah</span>
+      <ul>
+        <li>Lebih tenang saat kesal</li>
+        <li>Lebih jujur menyampaikan perasaan</li>
+        <li>Lebih sabar mendengar</li>
+        <li>Lebih istiqamah dalam ibadah harian</li>
+      </ul>
+    </div>
     <div class="hero-actions rv">
       <a class="btn btn-dark" href="#daftar">Lihat lembaga mitra
         <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -513,6 +575,48 @@ footer a:hover{color:#fff}
         <p class="closing-line rv">Bekal Nikah menemanimu di ruang itu, dari paham menjadi terbiasa.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- APLIKASI -->
+<section id="aplikasi">
+  <div class="wrap app-wrap">
+    <div>
+      <h2 class="h2 rv">Semua latihannya berjalan di satu aplikasi</h2>
+      <p class="lead rv" style="margin-top:20px">Bekal Nikah adalah aplikasi khusus untuk latihan kebiasaan pra nikah. Latihannya disusun dengan prinsip modifikasi perilaku, lalu ditemani konten edukasi singkat setiap pekan.</p>
+      <dl class="feat rv">
+        <div><dt>Peta Diri</dt><dd>Kuis refleksi di awal untuk melihat gaya ngobrol, cara mengelola emosi, dan kebiasaanmu saat ini.</dd></div>
+        <div><dt>Modifikasi perilaku</dt><dd>Rencana pemicu, respons pengganti, dan penguat untuk maksimal dua kebiasaan yang kamu pilih.</dd></div>
+        <div><dt>Konten edukasi</dt><dd>Materi singkat seputar komunikasi, emosi, dan kesiapan berumah tangga, bisa dibaca dalam beberapa menit.</dd></div>
+        <div><dt>Check-in dan progres</dt><dd>Sekitar 3 menit sehari bersama buddy sesama jenis, dengan grafik perubahan dari pekan ke pekan.</dd></div>
+      </dl>
+    </div>
+    <figure class="stage rv">
+      <div class="phone" aria-hidden="true">
+        <div class="screen">
+          <div class="scr-top"><span>Pekan 3 · Hari 4</span><b>Latihan hari ini</b></div>
+          <div class="scr-card dark">
+            <small>Kebiasaan 1</small>
+            <b>Tenang saat kesal</b>
+            <p>Saat pesan dibalas singkat: tarik napas, lalu tanya baik-baik.</p>
+            <div class="week"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+            <div class="scr-btns"><span class="yes">Sudah</span><span>Belum</span></div>
+          </div>
+          <div class="scr-card">
+            <small>Materi pekan ini</small>
+            <b>Jeda sebelum membalas</b>
+            <p>4 menit baca</p>
+          </div>
+          <div class="scr-card">
+            <small>Kebiasaan 2</small>
+            <b>Muhasabah sebelum tidur</b>
+            <div class="week light"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="scr-buddy"><span class="av">A</span>Buddy-mu sudah check-in hari ini</div>
+        </div>
+      </div>
+      <figcaption>Ilustrasi tampilan aplikasi</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -646,25 +750,37 @@ footer a:hover{color:#fff}
 <section id="bayar">
   <div class="wrap">
     <div class="head">
-      <h2 class="h2 rv">Bayar seikhlasnya untuk 12 pekan</h2>
-      <p class="lead rv">Semua kontribusi membuka program yang sama. Kontribusi yang lebih besar ikut membuka akses untuk calon pengantin yang kurang mampu.</p>
+      <h2 class="h2 rv"><span class="accent">Bayar seikhlasnya</span> untuk <span style="white-space:nowrap">12 pekan</span></h2>
+      <p class="lead rv">Berapa pun kontribusimu, yang kamu dapat sama. Kontribusi yang lebih besar ikut membuka akses untuk calon pengantin yang kurang mampu.</p>
     </div>
 
-    <div class="pay-grid rv">
-      <div class="pay"><b>Rp99.000</b><span>Kurang dari Rp1.200 per hari</span></div>
-      <div class="pay"><b>Rp175.000</b><span>Ikut membuka akses pasangan lain</span></div>
-      <div class="pay"><b>Rp250.000</b><span>Kontribusi subsidi lebih besar</span></div>
-      <div class="pay own"><b>Tentukan sendiri</b><span>Boleh kurang, boleh lebih</span></div>
-    </div>
-
-    <div class="pay-foot rv">
-      <ul class="checks">
-        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Dibayarkan saat mendaftar lewat lembaga mitra</li>
-        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Akses 12 pekan</li>
-        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tanpa tagihan otomatis</li>
-        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kartu progres tetap milikmu</li>
-      </ul>
-      <p class="pay-note">Halaman ini tidak menerima pembayaran. Pilih lembaga mitra di bawah untuk mendaftar.</p>
+    <div class="give-get">
+      <div class="give rv">
+        <p class="gg-label">Kamu memberi</p>
+        <h3 class="gg-title">Kontribusi seikhlasnya, sekali bayar</h3>
+        <div class="pay-grid">
+          <div class="pay"><b>Rp99.000</b><span>Kurang dari Rp1.200 per hari</span></div>
+          <div class="pay"><b>Rp175.000</b><span>Ikut membuka akses pasangan lain</span></div>
+          <div class="pay"><b>Rp250.000</b><span>Kontribusi subsidi lebih besar</span></div>
+          <div class="pay own"><b>Tentukan sendiri</b><span>Boleh kurang, boleh lebih</span></div>
+        </div>
+        <p class="pay-note">Dibayarkan saat mendaftar lewat lembaga mitra, tanpa tagihan otomatis. Halaman ini tidak menerima pembayaran.</p>
+      </div>
+      <div class="get rv">
+        <p class="gg-label">Kamu mendapat</p>
+        <h3 class="gg-title">Program lengkap 12 pekan</h3>
+        <ul class="get-list">
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Akses aplikasi Bekal Nikah</b> selama 12 pekan</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Peta Diri</b> untuk mengenali kebiasaanmu saat ini</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Rencana modifikasi perilaku</b> untuk maksimal dua kebiasaan</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Konten edukasi</b> singkat yang menemani setiap pekan</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Check-in harian</b> bersama buddy sesama jenis</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Grafik progres</b> dan kartu progres yang tetap milikmu</span></li>
+        </ul>
+        <a class="btn btn-light" href="#daftar">Lihat lembaga mitra
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4-4.5L15.5 10 11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 </section>
